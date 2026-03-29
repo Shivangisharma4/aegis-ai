@@ -58,7 +58,7 @@ export async function extractTextFromPDF(
         onProgress?.("Reading PDF file...");
 
         const arrayBuffer = await file.arrayBuffer();
-        console.log("ArrayBuffer length:", arrayBuffer.length);
+        console.log("ArrayBuffer length:", arrayBuffer.byteLength);
 
         // Load the PDF document
         const loadingTask = pdfjs.getDocument({
